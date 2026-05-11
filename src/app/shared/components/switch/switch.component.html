@@ -1,0 +1,10 @@
+<button
+  (click)="toggle()"
+  class="relative inline-flex h-[20px] w-[36px] rounded-full transition-colors"
+  [ngClass]="checked ? 'bg-blue-500' : 'bg-slate-700'"
+>
+  <span
+    class="absolute top-[2px] h-4 w-4 rounded-full bg-white transition-transform"
+    [ngClass]="checked ? 'translate-x-4' : 'translate-x-0'"
+  ></span>
+</button>

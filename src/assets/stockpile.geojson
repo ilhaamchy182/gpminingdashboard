@@ -1,0 +1,23 @@
+{
+"type": "FeatureCollection",
+"name": "stockpile",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": 1, "Idpoint": "SP01", "volume": 4722.163, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.898251996318379, -1.061602123655238 ] } },
+{ "type": "Feature", "properties": { "id": 2, "Idpoint": "SP02", "volume": 5341.048, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.899418279585831, -1.061104823217946 ] } },
+{ "type": "Feature", "properties": { "id": 3, "Idpoint": "SP03", "volume": 11026.713, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.900387845537921, -1.06080526206458 ] } },
+{ "type": "Feature", "properties": { "id": 4, "Idpoint": "SP04", "volume": 4740.978, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.89800749065472, -1.062297928811821 ] } },
+{ "type": "Feature", "properties": { "id": 5, "Idpoint": "SP05", "volume": 5518.276, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.898522602703622, -1.062407453779455 ] } },
+{ "type": "Feature", "properties": { "id": 6, "Idpoint": "SP06", "volume": 5881.524, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.899268699994977, -1.061766577693556 ] } },
+{ "type": "Feature", "properties": { "id": 7, "Idpoint": "SP07", "volume": 19011.452, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.900224446174747, -1.061855933951194 ] } },
+{ "type": "Feature", "properties": { "id": 8, "Idpoint": "SP08", "volume": 7189.261, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.899044553662677, -1.062428280978569 ] } },
+{ "type": "Feature", "properties": { "id": 9, "Idpoint": "SP09", "volume": 2800.887, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.89973579880396, -1.06270850814641 ] } },
+{ "type": "Feature", "properties": { "id": 10, "Idpoint": "SP10", "volume": 0.0, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.897986743722313, -1.062905184719839 ] } },
+{ "type": "Feature", "properties": { "id": 11, "Idpoint": "SP11", "volume": 3265.436, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.897979480179586, -1.063621622010312 ] } },
+{ "type": "Feature", "properties": { "id": 12, "Idpoint": "SP12", "volume": 1083.527, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.898569366530808, -1.06342415188823 ] } },
+{ "type": "Feature", "properties": { "id": 13, "Idpoint": "SP13", "volume": 15653.651, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.899314929308034, -1.063574774704362 ] } },
+{ "type": "Feature", "properties": { "id": 14, "Idpoint": "SP14", "volume": 413.972, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.900576287951864, -1.062825079067188 ] } },
+{ "type": "Feature", "properties": { "id": 15, "Idpoint": "SP15", "volume": 8748.929, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.897949809599254, -1.064267252596456 ] } },
+{ "type": "Feature", "properties": { "id": 16, "Idpoint": "SP16", "volume": 9478.91, "lastupdate": "2026-05-04" }, "geometry": { "type": "Point", "coordinates": [ 114.898556520641023, -1.064250610718371 ] } }
+]
+}

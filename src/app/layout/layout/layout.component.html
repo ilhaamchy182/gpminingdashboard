@@ -1,0 +1,11 @@
+<div class="flex flex-col h-screen w-full relative overflow-hidden bg-[#050B14]">
+  <app-header class="z-50 shrink-0"></app-header>
+
+  <div class="flex flex-1 relative overflow-hidden">
+    <app-map class="absolute inset-0 w-full h-full z-0 block"></app-map>
+
+    <div class="absolute inset-0 z-10 flex pointer-events-none bg-transparent">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>

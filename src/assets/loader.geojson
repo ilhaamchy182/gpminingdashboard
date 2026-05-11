@@ -1,0 +1,14 @@
+{
+"type": "FeatureCollection",
+"name": "loader",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 6, "id": 6, "Operator": "Reza", "Kode Unit": "2", "Jenis Alat": "Loader", "Merk": "Komatsu", "Model": "D155A-6", "Kapasitas": "-", "StatusUnit": "Aktif" }, "geometry": { "type": "Point", "coordinates": [ 114.899573140106284, -1.062556703932071 ] } },
+{ "type": "Feature", "properties": { "fid": 7, "id": 7, "Operator": "Bagas", "Kode Unit": "2", "Jenis Alat": "Loader", "Merk": "Komatsu", "Model": "D155A-6", "Kapasitas": "-", "StatusUnit": "Aktif" }, "geometry": { "type": "Point", "coordinates": [ 114.899551615580776, -1.062916725270721 ] } },
+{ "type": "Feature", "properties": { "fid": 12, "id": 12, "Operator": "Aditama", "Kode Unit": "2", "Jenis Alat": "Loader", "Merk": "Komatsu", "Model": "D155A-6", "Kapasitas": "-", "StatusUnit": "Aktif" }, "geometry": { "type": "Point", "coordinates": [ 114.898232382060172, -1.061407296382921 ] } },
+{ "type": "Feature", "properties": { "fid": 13, "id": 13, "Operator": "Yoga", "Kode Unit": "2", "Jenis Alat": "Loader", "Merk": "Komatsu", "Model": "D155A-6", "Kapasitas": "-", "StatusUnit": "Aktif" }, "geometry": { "type": "Point", "coordinates": [ 114.898139641426226, -1.061776331354243 ] } },
+{ "type": "Feature", "properties": { "fid": 15, "id": 15, "Operator": "Bintang", "Kode Unit": "2", "Jenis Alat": "Loader", "Merk": "Komatsu", "Model": "D155A-6", "Kapasitas": "-", "StatusUnit": "Aktif" }, "geometry": { "type": "Point", "coordinates": [ 114.899693675808948, -1.061026015072802 ] } },
+{ "type": "Feature", "properties": { "fid": 19, "id": 19, "Operator": "-", "Kode Unit": "2", "Jenis Alat": "Loader", "Merk": "Hino", "Model": "D155A-6", "Kapasitas": "-", "StatusUnit": "Breakdown" }, "geometry": { "type": "Point", "coordinates": [ 114.901980623572655, -1.062795217331744 ] } },
+{ "type": "Feature", "properties": { "fid": 20, "id": 20, "Operator": "-", "Kode Unit": "2", "Jenis Alat": "Loader", "Merk": "Komatsu", "Model": "D155A-6", "Kapasitas": "-", "StatusUnit": "Stand By" }, "geometry": { "type": "Point", "coordinates": [ 114.901873219169133, -1.063061257887321 ] } }
+]
+}

@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "excavator",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 22, "id": 22, "Operator": "-", "Kode Unit": "3", "Jenis Alat": "Excavator", "Merk": "Komatsu", "Model": "PC70-8", "Kapasitas": "0.3", "StatusUnit": "Stand By" }, "geometry": { "type": "Point", "coordinates": [ 114.901815591090696, -1.062644333977249 ] } },
+{ "type": "Feature", "properties": { "fid": 23, "id": 23, "Operator": "-", "Kode Unit": "3", "Jenis Alat": "Excavator", "Merk": "Komatsu", "Model": "PC70-8", "Kapasitas": "0.3", "StatusUnit": "Breakdown" }, "geometry": { "type": "Point", "coordinates": [ 114.901943246843814, -1.062691382579416 ] } },
+{ "type": "Feature", "properties": { "fid": 24, "id": 24, "Operator": "-", "Kode Unit": "3", "Jenis Alat": "Excavator", "Merk": "Komatsu", "Model": "PC70-8", "Kapasitas": "0.3", "StatusUnit": "Stand By" }, "geometry": { "type": "Point", "coordinates": [ 114.901742629745655, -1.062813179956536 ] } },
+{ "type": "Feature", "properties": { "fid": 25, "id": 25, "Operator": "-", "Kode Unit": "3", "Jenis Alat": "Excavator", "Merk": "Komatsu", "Model": "PC70-8", "Kapasitas": "0.3", "StatusUnit": "Aktif" }, "geometry": { "type": "Point", "coordinates": [ 114.90171878616826, -1.062971349052769 ] } }
+]
+}

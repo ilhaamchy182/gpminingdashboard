@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import 'leaflet/dist/leaflet.css';
+
+/* 1. Reset Dasar */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: #050B14;
+}
+
+/* 2. MATIKAN klik pada semua pembungkus UI Angular */
+/* Ini agar klik 'nembus' ke peta di bawahnya */
+app-root, 
+app-layout, 
+app-survey-topo, 
+app-live-fleet,
+.router-outlet-wrapper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none !important; /* WAJIB: Klik akan tembus */
+  display: flex;
+  z-index: 10;
+}
+
+/* 3. HIDUPKAN KEMBALI klik hanya untuk elemen yang memang perlu diklik */
+aside, 
+header, 
+button, 
+input, 
+.pointer-events-auto,
+.leaflet-control-container {
+  pointer-events: auto !important; /* Biar tombol & sidebar bisa diklik lagi */
+}
+
+/* 4. Pastikan Peta di paling bawah dan SIAP menerima klik */
+app-map {
+  position: absolute;
+  inset: 0;
+  z-index: 0 !important; /* Di belakang UI */
+  display: block;
+  pointer-events: auto !important; /* PETA HARUS BISA DIKLIK */
+}
+
+.leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+  cursor: grab !important;
+  background: #050B14 !important;
+}
+
+.leaflet-dragging .leaflet-container {
+  cursor: grabbing !important;
+}
